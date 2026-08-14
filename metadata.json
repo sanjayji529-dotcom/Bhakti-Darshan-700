@@ -1,0 +1,6 @@
+{
+  "name": "Bhakti Darshan 700",
+  "description": "भक्ति दर्शन 700 - श्रीकृष्ण उपदेश, संपूर्ण भगवद गीता ज्ञान, भक्ति वीडियो, भजन, आरती एवं दैनिक आध्यात्मिक विचार",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
